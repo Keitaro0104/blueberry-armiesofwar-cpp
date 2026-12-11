@@ -1,0 +1,8 @@
+# Game data derived from the user's own JAR — never publish (see data/README.md).
+# The engine + converter are public; each user converts their own JAR.
+data/
+decompiled/
+extracted/
+# Build outputs
+cpp/build/
+cpp/out/

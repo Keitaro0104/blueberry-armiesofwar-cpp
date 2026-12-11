@@ -1,0 +1,1324 @@
+{
+ "game": "Armies of War v1.0.0 (Glu Mobile, 2010, Sony Ericsson Satio U1)",
+ "sources": {
+  "widget_tree_adjacency": "119.glu (1140 B) via o.a()",
+  "badge_coords": "185.glu (337 B) via o.g()",
+  "map_header_markers": "187.glu (477 B) via o.c()",
+  "names_en": "9.glu language aggregate, string IDs 0x21FF0000|entry"
+ },
+ "map": {
+  "width": 2608,
+  "height": 1121,
+  "scroll_params": {
+   "i": 241,
+   "j": 160,
+   "k": 160
+  }
+ },
+ "continents": [
+  {
+   "id": 0,
+   "name_en": "South America",
+   "string_entry": 631,
+   "territories": [
+    30,
+    32,
+    36,
+    39
+   ]
+  },
+  {
+   "id": 1,
+   "name_en": "North America",
+   "string_entry": 428,
+   "territories": [
+    0,
+    1,
+    2,
+    7,
+    9,
+    10,
+    12,
+    17,
+    22
+   ]
+  },
+  {
+   "id": 2,
+   "name_en": "Africa",
+   "string_entry": 501,
+   "territories": [
+    26,
+    28,
+    31,
+    35,
+    38,
+    40
+   ]
+  },
+  {
+   "id": 3,
+   "name_en": "Europe",
+   "string_entry": 442,
+   "territories": [
+    4,
+    6,
+    14,
+    15,
+    16,
+    18,
+    19
+   ]
+  },
+  {
+   "id": 4,
+   "name_en": "Oceania",
+   "string_entry": 426,
+   "territories": [
+    33,
+    34,
+    37,
+    41
+   ]
+  },
+  {
+   "id": 5,
+   "name_en": "Asia",
+   "string_entry": 644,
+   "territories": [
+    3,
+    5,
+    8,
+    11,
+    13,
+    20,
+    21,
+    23,
+    24,
+    25,
+    27,
+    29
+   ]
+  }
+ ],
+ "territories": [
+  {
+   "id": 0,
+   "name_en": "Greenland",
+   "string_entry": 290,
+   "continent": 1,
+   "z": 2,
+   "pos": {
+    "x": 878,
+    "y": 228
+   },
+   "badge": {
+    "x": 186,
+    "y": 19
+   },
+   "neighbors": [
+    2,
+    6,
+    9
+   ]
+  },
+  {
+   "id": 1,
+   "name_en": "Alaska",
+   "string_entry": 580,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 165,
+    "y": 236
+   },
+   "badge": {
+    "x": 54,
+    "y": 24
+   },
+   "neighbors": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "id": 2,
+   "name_en": "Mackenzie",
+   "string_entry": 532,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 363,
+    "y": 255
+   },
+   "badge": {
+    "x": 95,
+    "y": 30
+   },
+   "neighbors": [
+    0,
+    1,
+    7,
+    10
+   ]
+  },
+  {
+   "id": 3,
+   "name_en": "Dudinka",
+   "string_entry": 523,
+   "continent": 5,
+   "z": 2,
+   "pos": {
+    "x": 1657,
+    "y": 265
+   },
+   "badge": {
+    "x": 342,
+    "y": 33
+   },
+   "neighbors": [
+    5,
+    11,
+    13,
+    20
+   ]
+  },
+  {
+   "id": 4,
+   "name_en": "Sweden",
+   "string_entry": 353,
+   "continent": 3,
+   "z": 1,
+   "pos": {
+    "x": 1174,
+    "y": 289
+   },
+   "badge": {
+    "x": 253,
+    "y": 39
+   },
+   "neighbors": [
+    14,
+    16
+   ]
+  },
+  {
+   "id": 5,
+   "name_en": "Siberia",
+   "string_entry": 633,
+   "continent": 5,
+   "z": 1,
+   "pos": {
+    "x": 1833,
+    "y": 298
+   },
+   "badge": {
+    "x": 378,
+    "y": 38
+   },
+   "neighbors": [
+    3,
+    8,
+    13
+   ]
+  },
+  {
+   "id": 6,
+   "name_en": "Iceland",
+   "string_entry": 316,
+   "continent": 3,
+   "z": 3,
+   "pos": {
+    "x": 984,
+    "y": 303
+   },
+   "badge": {
+    "x": 212,
+    "y": 46
+   },
+   "neighbors": [
+    0,
+    16
+   ]
+  },
+  {
+   "id": 7,
+   "name_en": "Vancouver",
+   "string_entry": 280,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 275,
+    "y": 310
+   },
+   "badge": {
+    "x": 75,
+    "y": 45
+   },
+   "neighbors": [
+    1,
+    2,
+    10,
+    12
+   ]
+  },
+  {
+   "id": 8,
+   "name_en": "Vladivostok",
+   "string_entry": 357,
+   "continent": 5,
+   "z": 2,
+   "pos": {
+    "x": 2094,
+    "y": 322
+   },
+   "badge": {
+    "x": 435,
+    "y": 50
+   },
+   "neighbors": [
+    1,
+    5,
+    13,
+    23,
+    24
+   ]
+  },
+  {
+   "id": 9,
+   "name_en": "Labrador",
+   "string_entry": 467,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 599,
+    "y": 327
+   },
+   "badge": {
+    "x": 142,
+    "y": 53
+   },
+   "neighbors": [
+    0,
+    10,
+    17
+   ]
+  },
+  {
+   "id": 10,
+   "name_en": "Ottawa",
+   "string_entry": 367,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 446,
+    "y": 339
+   },
+   "badge": {
+    "x": 115,
+    "y": 58
+   },
+   "neighbors": [
+    2,
+    7,
+    9,
+    12,
+    17
+   ]
+  },
+  {
+   "id": 11,
+   "name_en": "Omsk",
+   "string_entry": 435,
+   "continent": 5,
+   "z": 1,
+   "pos": {
+    "x": 1583,
+    "y": 345
+   },
+   "badge": {
+    "x": 330,
+    "y": 51
+   },
+   "neighbors": [
+    3,
+    14,
+    20,
+    21,
+    24
+   ]
+  },
+  {
+   "id": 12,
+   "name_en": "California",
+   "string_entry": 420,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 178,
+    "y": 372
+   },
+   "badge": {
+    "x": 65,
+    "y": 66
+   },
+   "neighbors": [
+    7,
+    10,
+    17,
+    22
+   ]
+  },
+  {
+   "id": 13,
+   "name_en": "Tchita",
+   "string_entry": 360,
+   "continent": 5,
+   "z": 1,
+   "pos": {
+    "x": 1943,
+    "y": 378
+   },
+   "badge": {
+    "x": 402,
+    "y": 66
+   },
+   "neighbors": [
+    3,
+    5,
+    8,
+    20,
+    24
+   ]
+  },
+  {
+   "id": 14,
+   "name_en": "Moscow",
+   "string_entry": 560,
+   "continent": 3,
+   "z": 2,
+   "pos": {
+    "x": 1396,
+    "y": 380
+   },
+   "badge": {
+    "x": 292,
+    "y": 65
+   },
+   "neighbors": [
+    4,
+    11,
+    19,
+    21,
+    25
+   ]
+  },
+  {
+   "id": 15,
+   "name_en": "Germany",
+   "string_entry": 269,
+   "continent": 3,
+   "z": 0,
+   "pos": {
+    "x": 1143,
+    "y": 383
+   },
+   "badge": {
+    "x": 248,
+    "y": 71
+   },
+   "neighbors": [
+    16,
+    18,
+    19
+   ]
+  },
+  {
+   "id": 16,
+   "name_en": "England",
+   "string_entry": 371,
+   "continent": 3,
+   "z": 3,
+   "pos": {
+    "x": 920,
+    "y": 393
+   },
+   "badge": {
+    "x": 203,
+    "y": 68
+   },
+   "neighbors": [
+    4,
+    6,
+    15,
+    18
+   ]
+  },
+  {
+   "id": 17,
+   "name_en": "New York",
+   "string_entry": 341,
+   "continent": 1,
+   "z": 1,
+   "pos": {
+    "x": 379,
+    "y": 414
+   },
+   "badge": {
+    "x": 98,
+    "y": 79
+   },
+   "neighbors": [
+    9,
+    10,
+    12,
+    22
+   ]
+  },
+  {
+   "id": 18,
+   "name_en": "Iberia",
+   "string_entry": 565,
+   "continent": 3,
+   "z": 0,
+   "pos": {
+    "x": 1083,
+    "y": 422
+   },
+   "badge": {
+    "x": 232,
+    "y": 83
+   },
+   "neighbors": [
+    15,
+    16,
+    19,
+    26,
+    28
+   ]
+  },
+  {
+   "id": 19,
+   "name_en": "Poland",
+   "string_entry": 495,
+   "continent": 3,
+   "z": 1,
+   "pos": {
+    "x": 1267,
+    "y": 427
+   },
+   "badge": {
+    "x": 272,
+    "y": 81
+   },
+   "neighbors": [
+    14,
+    15,
+    18,
+    25,
+    26
+   ]
+  },
+  {
+   "id": 20,
+   "name_en": "Mongolia",
+   "string_entry": 423,
+   "continent": 5,
+   "z": 0,
+   "pos": {
+    "x": 1884,
+    "y": 435
+   },
+   "badge": {
+    "x": 386,
+    "y": 81
+   },
+   "neighbors": [
+    3,
+    11,
+    13,
+    24
+   ]
+  },
+  {
+   "id": 21,
+   "name_en": "Aral",
+   "string_entry": 561,
+   "continent": 5,
+   "z": 2,
+   "pos": {
+    "x": 1620,
+    "y": 439
+   },
+   "badge": {
+    "x": 336,
+    "y": 83
+   },
+   "neighbors": [
+    11,
+    14,
+    24,
+    25,
+    27
+   ]
+  },
+  {
+   "id": 22,
+   "name_en": "Mexico",
+   "string_entry": 600,
+   "continent": 1,
+   "z": 0,
+   "pos": {
+    "x": 150,
+    "y": 478
+   },
+   "badge": {
+    "x": 57,
+    "y": 97
+   },
+   "neighbors": [
+    12,
+    17,
+    30
+   ]
+  },
+  {
+   "id": 23,
+   "name_en": "Japan",
+   "string_entry": 652,
+   "continent": 5,
+   "z": 3,
+   "pos": {
+    "x": 2310,
+    "y": 495
+   },
+   "badge": {
+    "x": 469,
+    "y": 98
+   },
+   "neighbors": [
+    8,
+    24
+   ]
+  },
+  {
+   "id": 24,
+   "name_en": "China",
+   "string_entry": 441,
+   "continent": 5,
+   "z": 2,
+   "pos": {
+    "x": 2018,
+    "y": 499
+   },
+   "badge": {
+    "x": 414,
+    "y": 106
+   },
+   "neighbors": [
+    8,
+    11,
+    13,
+    20,
+    21,
+    23,
+    27,
+    29
+   ]
+  },
+  {
+   "id": 25,
+   "name_en": "Middle East",
+   "string_entry": 293,
+   "continent": 5,
+   "z": 1,
+   "pos": {
+    "x": 1448,
+    "y": 527
+   },
+   "badge": {
+    "x": 305,
+    "y": 108
+   },
+   "neighbors": [
+    14,
+    19,
+    21,
+    26,
+    27
+   ]
+  },
+  {
+   "id": 26,
+   "name_en": "Egypt",
+   "string_entry": 474,
+   "continent": 2,
+   "z": 1,
+   "pos": {
+    "x": 1220,
+    "y": 542
+   },
+   "badge": {
+    "x": 267,
+    "y": 115
+   },
+   "neighbors": [
+    18,
+    19,
+    25,
+    28,
+    31
+   ]
+  },
+  {
+   "id": 27,
+   "name_en": "India",
+   "string_entry": 266,
+   "continent": 5,
+   "z": 1,
+   "pos": {
+    "x": 1755,
+    "y": 568
+   },
+   "badge": {
+    "x": 363,
+    "y": 121
+   },
+   "neighbors": [
+    21,
+    24,
+    25,
+    29,
+    34
+   ]
+  },
+  {
+   "id": 28,
+   "name_en": "Algeria",
+   "string_entry": 432,
+   "continent": 2,
+   "z": 2,
+   "pos": {
+    "x": 1044,
+    "y": 572
+   },
+   "badge": {
+    "x": 230,
+    "y": 126
+   },
+   "neighbors": [
+    18,
+    26,
+    31,
+    32,
+    35
+   ]
+  },
+  {
+   "id": 29,
+   "name_en": "Vietnam",
+   "string_entry": 340,
+   "continent": 5,
+   "z": 0,
+   "pos": {
+    "x": 1974,
+    "y": 600
+   },
+   "badge": {
+    "x": 409,
+    "y": 134
+   },
+   "neighbors": [
+    24,
+    27,
+    33
+   ]
+  },
+  {
+   "id": 30,
+   "name_en": "Gran Colombia",
+   "string_entry": 522,
+   "continent": 0,
+   "z": 1,
+   "pos": {
+    "x": 412,
+    "y": 601
+   },
+   "badge": {
+    "x": 109,
+    "y": 129
+   },
+   "neighbors": [
+    22,
+    32,
+    36
+   ]
+  },
+  {
+   "id": 31,
+   "name_en": "Sudan",
+   "string_entry": 589,
+   "continent": 2,
+   "z": 2,
+   "pos": {
+    "x": 1363,
+    "y": 618
+   },
+   "badge": {
+    "x": 294,
+    "y": 141
+   },
+   "neighbors": [
+    26,
+    28,
+    35,
+    38,
+    40
+   ]
+  },
+  {
+   "id": 32,
+   "name_en": "Brazil",
+   "string_entry": 480,
+   "continent": 0,
+   "z": 2,
+   "pos": {
+    "x": 603,
+    "y": 698
+   },
+   "badge": {
+    "x": 142,
+    "y": 161
+   },
+   "neighbors": [
+    28,
+    30,
+    36,
+    39
+   ]
+  },
+  {
+   "id": 33,
+   "name_en": "Borneo",
+   "string_entry": 491,
+   "continent": 4,
+   "z": 3,
+   "pos": {
+    "x": 2090,
+    "y": 700
+   },
+   "badge": {
+    "x": 432,
+    "y": 161
+   },
+   "neighbors": [
+    29,
+    37,
+    41
+   ]
+  },
+  {
+   "id": 34,
+   "name_en": "Sumatra",
+   "string_entry": 415,
+   "continent": 4,
+   "z": 0,
+   "pos": {
+    "x": 1920,
+    "y": 705
+   },
+   "badge": {
+    "x": 396,
+    "y": 167
+   },
+   "neighbors": [
+    27,
+    41
+   ]
+  },
+  {
+   "id": 35,
+   "name_en": "Congo",
+   "string_entry": 397,
+   "continent": 2,
+   "z": 2,
+   "pos": {
+    "x": 1222,
+    "y": 714
+   },
+   "badge": {
+    "x": 260,
+    "y": 167
+   },
+   "neighbors": [
+    28,
+    31,
+    40
+   ]
+  },
+  {
+   "id": 36,
+   "name_en": "Andes",
+   "string_entry": 483,
+   "continent": 0,
+   "z": 1,
+   "pos": {
+    "x": 443,
+    "y": 726
+   },
+   "badge": {
+    "x": 110,
+    "y": 169
+   },
+   "neighbors": [
+    30,
+    32,
+    39
+   ]
+  },
+  {
+   "id": 37,
+   "name_en": "New Guinea",
+   "string_entry": 544,
+   "continent": 4,
+   "z": 0,
+   "pos": {
+    "x": 2297,
+    "y": 780
+   },
+   "badge": {
+    "x": 470,
+    "y": 183
+   },
+   "neighbors": [
+    33,
+    41
+   ]
+  },
+  {
+   "id": 38,
+   "name_en": "Madagascar",
+   "string_entry": 381,
+   "continent": 2,
+   "z": 3,
+   "pos": {
+    "x": 1472,
+    "y": 799
+   },
+   "badge": {
+    "x": 309,
+    "y": 189
+   },
+   "neighbors": [
+    31,
+    40
+   ]
+  },
+  {
+   "id": 39,
+   "name_en": "Del Plata",
+   "string_entry": 545,
+   "continent": 0,
+   "z": 1,
+   "pos": {
+    "x": 498,
+    "y": 821
+   },
+   "badge": {
+    "x": 120,
+    "y": 202
+   },
+   "neighbors": [
+    32,
+    36
+   ]
+  },
+  {
+   "id": 40,
+   "name_en": "South Africa",
+   "string_entry": 511,
+   "continent": 2,
+   "z": 2,
+   "pos": {
+    "x": 1249,
+    "y": 830
+   },
+   "badge": {
+    "x": 264,
+    "y": 200
+   },
+   "neighbors": [
+    31,
+    35,
+    38
+   ]
+  },
+  {
+   "id": 41,
+   "name_en": "Australia",
+   "string_entry": 620,
+   "continent": 4,
+   "z": 2,
+   "pos": {
+    "x": 2081,
+    "y": 861
+   },
+   "badge": {
+    "x": 428,
+    "y": 210
+   },
+   "neighbors": [
+    33,
+    34,
+    37
+   ]
+  }
+ ],
+ "markers_187": [
+  {
+   "x": 0,
+   "y": 151
+  },
+  {
+   "x": 284,
+   "y": 562
+  },
+  {
+   "x": 832,
+   "y": 219
+  },
+  {
+   "x": 873,
+   "y": 477
+  },
+  {
+   "x": 1275,
+   "y": 210
+  },
+  {
+   "x": 1827,
+   "y": 656
+  },
+  {
+   "x": 1129,
+   "y": 892
+  },
+  {
+   "x": 111,
+   "y": 287
+  },
+  {
+   "x": 526,
+   "y": 425
+  },
+  {
+   "x": 518,
+   "y": 296
+  },
+  {
+   "x": 102,
+   "y": 859
+  },
+  {
+   "x": 628,
+   "y": 827
+  },
+  {
+   "x": 976,
+   "y": 734
+  },
+  {
+   "x": 878,
+   "y": 337
+  },
+  {
+   "x": 1070,
+   "y": 344
+  },
+  {
+   "x": 1327,
+   "y": 890
+  },
+  {
+   "x": 1407,
+   "y": 590
+  },
+  {
+   "x": 1314,
+   "y": 503
+  },
+  {
+   "x": 1840,
+   "y": 240
+  },
+  {
+   "x": 2058,
+   "y": 203
+  },
+  {
+   "x": 2297,
+   "y": 695
+  },
+  {
+   "x": 2194,
+   "y": 784
+  },
+  {
+   "x": 2197,
+   "y": 943
+  },
+  {
+   "x": 1838,
+   "y": 615
+  },
+  {
+   "x": 1967,
+   "y": 693
+  },
+  {
+   "x": 186,
+   "y": 617
+  },
+  {
+   "x": 315,
+   "y": 564
+  },
+  {
+   "x": 340,
+   "y": 751
+  },
+  {
+   "x": 435,
+   "y": 216
+  },
+  {
+   "x": 724,
+   "y": 724
+  },
+  {
+   "x": 780,
+   "y": 890
+  },
+  {
+   "x": 1046,
+   "y": 666
+  },
+  {
+   "x": 683,
+   "y": 500
+  },
+  {
+   "x": 821,
+   "y": 419
+  },
+  {
+   "x": 804,
+   "y": 545
+  },
+  {
+   "x": 1076,
+   "y": 257
+  },
+  {
+   "x": 1133,
+   "y": 466
+  },
+  {
+   "x": 1384,
+   "y": 236
+  },
+  {
+   "x": 1551,
+   "y": 208
+  },
+  {
+   "x": 1651,
+   "y": 592
+  },
+  {
+   "x": 1461,
+   "y": 705
+  },
+  {
+   "x": 1821,
+   "y": 807
+  },
+  {
+   "x": 2185,
+   "y": 520
+  },
+  {
+   "x": 2334,
+   "y": 307
+  },
+  {
+   "x": 621,
+   "y": 613
+  },
+  {
+   "x": 401,
+   "y": 891
+  },
+  {
+   "x": 277,
+   "y": 480
+  },
+  {
+   "x": 686,
+   "y": 251
+  },
+  {
+   "x": 1225,
+   "y": 142
+  },
+  {
+   "x": 1511,
+   "y": 815
+  },
+  {
+   "x": 1673,
+   "y": 739
+  },
+  {
+   "x": 2188,
+   "y": 389
+  },
+  {
+   "x": 2164,
+   "y": 261
+  },
+  {
+   "x": 2388,
+   "y": 520
+  },
+  {
+   "x": 2477,
+   "y": 416
+  },
+  {
+   "x": 2454,
+   "y": 694
+  },
+  {
+   "x": 944,
+   "y": 933
+  }
+ ],
+ "marker_sprites_o_e": [
+  6,
+  5,
+  10,
+  7,
+  9,
+  8,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21,
+  21
+ ],
+ "marker_frames_o_f": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  0,
+  2
+ ]
+}
